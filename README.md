@@ -82,14 +82,7 @@ cp .env.example .env
 npm start
 ```
 
-Edit `.env` before starting the server:
 
-```env
-MONGO_URI=mongodb+srv://username:password@cluster-name.mongodb.net/pccoer-navigator
-PORT=5000
-ADMIN_USERNAME=admin
-ADMIN_PASSWORD_HASH=<bcrypt-password-hash>
-```
 
 Never commit real database credentials or password hashes for actual accounts. Use placeholders in documentation and keep `.env` private.
 
@@ -143,14 +136,3 @@ The backend exposes routes for divisions, classrooms, faculties, timetables, lab
 - `/api/admin`
 
 Use `Campus Navigator/server/server.js` as the route registration reference.
-
-## Development notes
-
-- Keep secrets in `.env` and do not commit them.
-- The backend and frontend are separate applications and must be run in separate terminals.
-- Uploaded files are stored in `Campus Navigator/server/uploads`.
-- Frontend API URLs may need updating when the backend is deployed to another host.
-
-## License
-
-No license has been added to this repository. Add a license before redistributing or using the project for production purposes.
