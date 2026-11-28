@@ -1,70 +1,57 @@
-# Getting Started with Create React App
+# Campus Navigator Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This directory contains the React frontend for Campus Navigator. It provides public campus information and navigation pages plus protected administration screens.
 
-## Available Scripts
+## Pages
 
-In the project directory, you can run:
+- Landing page and search
+- Classroom lookup
+- Faculty lookup
+- Campus infrastructure map
+- Practical labs
+- Admin login and dashboard
+- Admin management for classrooms, divisions, faculty, and timetables
 
-### `npm start`
+## Setup
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Requirements:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Node.js 18 or newer
+- npm
+- The Express backend running locally or remotely
 
-### `npm test`
+Install and start:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+cd "Campus Navigator/pccoer-navigator"
+npm install
+npm start
+```
 
-### `npm run build`
+The development server is available at `http://localhost:3000` by default.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Scripts
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm start       # Start the development server
+npm test        # Run tests in watch mode
+npm run build   # Create a production build
+npm run eject   # Eject Create React App configuration
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Use `npm run eject` only when necessary; it is a one-way operation.
 
-### `npm run eject`
+## Backend connection
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The frontend communicates with the Express API. Ensure the backend is running and verify API base URLs in the frontend source when changing hosts or ports.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Main technologies
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- React
+- React Router
+- Bootstrap and React Bootstrap
+- Axios
+- Framer Motion
+- Lucide React
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+See the repository-level [README](../../README.md) for complete setup and project information.
